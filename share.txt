@@ -1,0 +1,10 @@
+Title:
+Capital Markets Regulatory Compliance Query agent
+Problem Statement:
+Regulatory requirements in capital markets are complex and frequency updated, making compliance verification challenging for financial institutions. Staff must interpret dense legal texts and map them to internal processes. A generative Ai agent that answers compliance-related questions by referencing regulatory documents can reduce reliance on legal experts and speed decision-making. this fosters adherence to regulations and minimize risk.
+
+Data requirements:
+Regulatory documents such as SEC fillings, Basel accords and Market rules in text or PDF formats. Metadata including effective dates , jurisdiction, and document hierarchy. Compliance FAQs and past inquiry logs for context.
+
+Expected output:
+the output is a conversational agent accessible via. chat UI that delivers detailed , situation-backed answers to compliance question. Responses include document excerpts and summarizes of relevant obligations. the agent supports exporting Q&A transcripts and reference lists as PDF reports.

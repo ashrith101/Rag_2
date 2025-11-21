@@ -1,0 +1,10 @@
+streamlit
+pdfminer.six
+langchain==0.1.17
+langchain-openai==0.0.5
+langchain-text-splitters==0.0.1
+langchain-community==0.0.21
+httpx
+tiktoken
+chromadb==0.5.3
+fpdf

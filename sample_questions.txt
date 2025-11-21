@@ -1,0 +1,6 @@
+1. What are the key obligations under the Basel III Liquidity Coverage Ratio (LCR) standard?
+2. How should a bank monitor and report its Basel III capital conservation buffer usage?
+3. What policies and controls are required to comply with SEC Best Execution obligations?
+4. How should a firm design and maintain insider lists under the EU Market Abuse Regulation (MAR)?
+5. What are the main requirements of SEC Regulation NMS Rule 611 (Order Protection Rule)?
+
